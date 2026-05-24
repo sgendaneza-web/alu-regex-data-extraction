@@ -1,0 +1,101 @@
+{
+    "emails": {
+        "alu_staff": [
+            "fatou.diallo@alueducation.com",
+            "amara.nwosu@alueducation.com"
+        ],
+        "alu_alumni": [
+            "k.asante@alumni.alueducation.com"
+        ],
+        "alu_si": [
+            "l.dube@si.alueducation.com"
+        ],
+        "all_emails": [
+            "kwameasante94@yahoo.com",
+            "tendai_moyo@nexusmail.com",
+            "amara.nwosu@alueducation.com",
+            "l.dube@si.alueducation.com",
+            "fatou.diallo@alueducation.com",
+            "fake_user_9912@tempmail.xyz",
+            "amara.nw@gmail.com",
+            "k.asante@alumni.alueducation.com"
+        ]
+    },
+    "credit_cards": {
+        "note": "Full card numbers are masked for security",
+        "found": [
+            "**** **** **** 9010",
+            "**** **** **** 6548",
+            "**** **** **** 1111",
+            "**** **** **** 7788",
+            "**** **** **** 1234",
+            "**** **** **** 3456",
+            "**** **** 10005"
+        ]
+    },
+    "urls": {
+        "clean": [
+            "https://si.alueducation.com/blog/global-summit-2024-recap",
+            "https://instagram.com/tendai.moyo.photography",
+            "https://fatoudiallo.medium.com/mobile-money-slides-nov2024",
+            "https://www.journals.org/fintech/mobile-money-west-africa-2024.pdf",
+            "https://drive.google.com/drive/folders/1aB2cD3eF4gH5iJ",
+            "https://www.startupgh.io/careers?ref=social",
+            "https://www.linkedin.com/in/kwame-asante-gh",
+            "https://twitter.com/tendai_moyo",
+            "https://www.startupgh.io/blog",
+            "https://nexus.io/users/tendai-moyo",
+            "https://github.com/lindiwe-dube",
+            "https://nexus.io/users/kwame-asante",
+            "https://nexus.io/discussions/thread/mobile-money-2024",
+            "https://www.tendaiphotos.co.zw/gallery/harare-golden-hour",
+            "https://nexus.io/users/amara-nwosu",
+            "https://fatoudiallo.medium.com/tech-in-west-africa-2024",
+            "https://nexus.io/users/lindiwe-dube",
+            "https://nexus.io/users/fatou-diallo",
+            "https://slides.amaranwosu.dev/Lagos-Tech-Summit-2024.pdf",
+            "https://amaranwosu.dev/portfolio",
+            "https://dev.to/amara-nwosu/backend-systems-africa-2024"
+        ],
+        "suspicious": [
+            "http://totally-not-malware.ru/win-prize?ref=aXNzdWU=",
+            "https://totally-legit-site.xyz/free-money?redirect=http://phishing.ru"
+        ]
+    },
+    "hashtags": [
+        "#Zimbabwe",
+        "#DataForGood",
+        "#BackendDev",
+        "#GoldenHour",
+        "#workfromhome",
+        "#InclusiveFinance",
+        "#Innovation",
+        "#StartupLife",
+        "#Hiring",
+        "#MobileMoney",
+        "#AfricanPhotography",
+        "#GhanaJollof",
+        "#TechForAfrica",
+        "#WomenInTech",
+        "#passive",
+        "#Fintech",
+        "#DataDriven",
+        "#SocialImpact",
+        "#WestAfrica",
+        "#ALUAlumni",
+        "#clickhere",
+        "#NatureLovers",
+        "#ALU2024",
+        "#money",
+        "#Photography",
+        "#free",
+        "#10kUsers",
+        "#Ghana",
+        "#MondayMotivation",
+        "#income",
+        "#OpenSource",
+        "#rich",
+        "#GoodWork",
+        "#AfricaTech"
+    ]
+}

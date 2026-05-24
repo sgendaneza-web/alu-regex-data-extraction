@@ -1,0 +1,223 @@
+================================================================
+  NEXUS SOCIAL ANALYTICS PLATFORM — RAW API RESPONSE DUMP
+  Endpoint: /api/v2/feed/aggregate
+  Timestamp: 2024-11-14T08:32:11Z
+  Response ID: resp_8f3kq92xLmP
+================================================================
+
+--- SECTION 1: USER PROFILES ---
+
+[USER_001]
+Name: Amara Nwosu
+Email: amara.nwosu@alueducation.com
+Backup Email: amara.nw@gmail.com
+Phone: +250 788 123 456
+Subscription Tier: Pro
+Payment Method: Visa **** 4532 7891 0123 6548
+Profile URL: https://nexus.io/users/amara-nwosu
+Portfolio: https://amaranwosu.dev/portfolio
+Bio: "Building Africa's digital future one line of code at a time. #TechForAfrica #ALUAlumni"
+Last Active: 2024-11-13T22:10:00Z
+
+[USER_002]
+Name: Kwame Asante
+Email: k.asante@alumni.alueducation.com
+Backup Email: kwameasante94@yahoo.com
+Phone: +233 20 456 7890
+Subscription Tier: Free
+Payment Method: Mastercard **** 5425 2334 5678 9010
+Profile URL: https://nexus.io/users/kwame-asante
+LinkedIn: https://www.linkedin.com/in/kwame-asante-gh
+Bio: "Entrepreneur | Pan-Africanist | Coffee addict ☕ #StartupLife #GhanaJollof #Innovation"
+Last Active: 2024-11-14T05:47:23Z
+
+[USER_003]
+Name: Lindiwe Dube
+Email: l.dube@si.alueducation.com
+Phone: +27 71 234 5678
+Subscription Tier: Enterprise
+Payment Method: Visa **** 4916 3344 5566 7788
+Profile URL: https://nexus.io/users/lindiwe-dube
+GitHub: https://github.com/lindiwe-dube
+Bio: "Social impact researcher. Data tells stories. #DataForGood #SocialImpact #WomenInTech"
+Last Active: 2024-11-14T07:00:00Z
+
+[USER_004]  ← FLAGGED: suspicious registration
+Name: John D03
+Email: <script>alert('xss')</script>@evil.com
+Alt Email: "admin'--@hack.io"
+Phone: 000-000-0000
+Payment Method: 1234 1234 1234 1234
+Profile URL: javascript:alert('you got hacked')
+Bio: "#free #money #clickhere http://totally-not-malware.ru/win-prize?ref=aXNzdWU="
+Last Active: 2024-11-14T08:00:01Z
+
+[USER_005]
+Name: Fatou Diallo
+Email: fatou.diallo@alueducation.com
+Phone: +221 77 890 1234
+Subscription Tier: Pro
+Payment Method: Amex **** 3782 822463 10005
+Profile URL: https://nexus.io/users/fatou-diallo
+Blog: https://fatoudiallo.medium.com/tech-in-west-africa-2024
+Bio: "Fintech enthusiast. Making finance work for everyone. #Fintech #WestAfrica #InclusiveFinance"
+Last Active: 2024-11-13T18:30:00Z
+
+[USER_006]
+Name: Tendai Moyo
+Email: tendai_moyo@nexusmail.com
+Phone: +263 77 234 5678
+Subscription Tier: Free
+Payment Method: Visa **** 4111 1111 1111 1111
+Profile URL: https://nexus.io/users/tendai-moyo
+Twitter: https://twitter.com/tendai_moyo
+Bio: "Just vibing. #MondayMotivation #Zimbabwe #Photography"
+Last Active: 2024-11-12T14:22:10Z
+
+
+--- SECTION 2: RECENT POSTS FEED ---
+
+[POST_ID: pst_001 | 2024-11-14T06:15:00Z]
+Author: amara.nwosu@alueducation.com
+Content: "Just published my new article on scalable backend systems for African startups!
+Check it out here: https://dev.to/amara-nwosu/backend-systems-africa-2024
+Also dropping some slides from my talk: https://slides.amaranwosu.dev/Lagos-Tech-Summit-2024.pdf
+Feedback welcome  #BackendDev #AfricaTech #TechForAfrica #OpenSource"
+Likes: 214 | Shares: 87 | Comments: 33
+
+[POST_ID: pst_002 | 2024-11-14T05:30:00Z]
+Author: kwameasante94@yahoo.com
+Content: "Our startup just hit 10,000 users!!  None of this would be possible without the team.
+Shoutout to everyone who believed in us early. Follow our journey at https://www.startupgh.io/blog
+We're also hiring — check open roles: https://www.startupgh.io/careers?ref=social
+#StartupLife #Ghana #10kUsers #Hiring #Innovation"
+Likes: 891 | Shares: 342 | Comments: 128
+
+[POST_ID: pst_003 | 2024-11-14T04:00:00Z]  ← FLAGGED: suspected spam
+Author: @@@@invalid-user
+Content: "MAKE $5000 A WEEK WORKING FROM HOME!!! Click here NOW:
+http://
+Also visit: https://totally-legit-site.xyz/free-money?redirect=http://phishing.ru
+Email us: getrich@@scam..com
+Use code WINNER to claim your prize!! #money #free #rich #passive #income #workfromhome"
+Likes: 2 | Shares: 0 | Comments: 1
+
+[POST_ID: pst_004 | 2024-11-13T22:00:00Z]
+Author: l.dube@si.alueducation.com
+Content: "Wrapping up an incredible week at the Global Social Innovation Summit!
+Full recap on our website: https://si.alueducation.com/blog/global-summit-2024-recap
+Resources from the event: https://drive.google.com/drive/folders/1aB2cD3eF4gH5iJ
+Connect with fellow innovators using #SocialImpact #GoodWork #Innovation #ALU2024"
+Likes: 445 | Shares: 190 | Comments: 67
+
+[POST_ID: pst_005 | 2024-11-13T20:45:00Z]
+Author: fatou.diallo@alueducation.com
+Content: "Interesting panel today on mobile money adoption across West Africa.
+Reference paper: https://www.journals.org/fintech/mobile-money-west-africa-2024.pdf
+Live discussion thread: https://nexus.io/discussions/thread/mobile-money-2024
+My slides: https://fatoudiallo.medium.com/mobile-money-slides-nov2024
+#Fintech #MobileMoney #WestAfrica #InclusiveFinance #DataDriven"
+Likes: 673 | Shares: 211 | Comments: 94
+
+[POST_ID: pst_006 | 2024-11-13T18:00:00Z]
+Author: tendai_moyo@nexusmail.com
+Content: "Golden hour hits differently in Harare 📸
+Photo series dropping this weekend on https://www.tendaiphotos.co.zw/gallery/harare-golden-hour
+Follow for more: https://instagram.com/tendai.moyo.photography
+#Photography #Zimbabwe #GoldenHour #AfricanPhotography #NatureLovers"
+Likes: 1204 | Shares: 388 | Comments: 201
+
+
+--- SECTION 3: PAYMENT TRANSACTION LOGS ---
+
+[TXN_7741 | 2024-11-14T07:00:00Z]
+User: amara.nwosu@alueducation.com
+Amount: $49.99 USD
+Card: 4532 7891 0123 6548
+Status: SUCCESS
+Receipt sent to: amara.nw@gmail.com
+
+[TXN_7742 | 2024-11-14T06:58:00Z]
+User: fatou.diallo@alueducation.com
+Amount: $49.99 USD
+Card: 3782 822463 10005
+Status: SUCCESS
+Receipt sent to: fatou.diallo@alueducation.com
+
+[TXN_7743 | 2024-11-14T06:30:00Z]  ← FLAGGED: card failed Luhn check
+User: fake_user_9912@tempmail.xyz
+Amount: $999.99 USD
+Card: 1234 5678 9012 3456
+Status: DECLINED
+Note: Card number failed validation. Possible test/fake card.
+
+[TXN_7744 | 2024-11-13T23:11:00Z]
+User: k.asante@alumni.alueducation.com
+Amount: $0.00 USD
+Card: 5425 2334 5678 9010
+Status: PENDING
+Note: Free tier — no charge applied.
+
+[TXN_7745 | 2024-11-13T21:55:00Z]  ← FLAGGED: SQL injection attempt
+User: ' OR '1'='1
+Amount: $0 USD
+Card: ' DROP TABLE transactions; --
+Status: BLOCKED
+Note: Input sanitized. Potential SQL injection attempt detected in user and card fields.
+
+
+--- SECTION 4: HASHTAG ANALYTICS ---
+
+Top trending hashtags (last 24h):
+#TechForAfrica        → 4,821 mentions
+#Innovation           → 3,209 mentions
+#StartupLife          → 2,987 mentions
+#WomenInTech          → 2,104 mentions
+#DataForGood          → 1,876 mentions
+#Fintech              → 1,654 mentions
+#OpenSource           → 1,432 mentions
+#ALU2024              → 988 mentions
+#SocialImpact         → 876 mentions
+#MondayMotivation     → 754 mentions
+#Photography          → 698 mentions
+#GoldenHour           → 601 mentions
+
+Rejected/malformed hashtag attempts:
+# (empty — no tag body)
+#    SpacedOut (space after hash)
+# 123 (space before digits)
+#! (special character only)
+
+
+--- SECTION 5: SYSTEM ALERTS & AUDIT LOG ---
+
+[ALERT | 2024-11-14T08:00:05Z] Suspicious user registration blocked.
+  Email field contained HTML/script tags — input rejected before processing.
+  Raw value logged (sanitized): [REDACTED]
+
+[ALERT | 2024-11-14T06:30:10Z] Payment card failed Luhn algorithm check.
+  Card number: [REDACTED — last 4 digits: 3456]
+  Action: Transaction declined. User notified.
+
+[ALERT | 2024-11-14T05:59:44Z] Malformed URL detected in post pst_003.
+  Value: "http://" — no host provided.
+  Action: URL stripped from post before display.
+
+[ALERT | 2024-11-14T05:59:44Z] Possible open redirect in post pst_003.
+  URL contained redirect parameter pointing to external unverified domain.
+  Action: Post flagged for manual review.
+
+[ALERT | 2024-11-14T07:45:00Z] SQL injection pattern detected in transaction log.
+  Fields affected: user_id, card_number
+  Action: Query parameterized. Input blocked. IP logged.
+
+[INFO  | 2024-11-14T08:32:11Z] Aggregate feed generation complete.
+  Total users processed: 6
+  Total posts processed: 6
+  Total transactions processed: 5
+  Alerts triggered: 5
+  Response size: 14.2 KB
+
+================================================================
+  END OF API RESPONSE
+================================================================
