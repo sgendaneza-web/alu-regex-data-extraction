@@ -1,4 +1,5 @@
 *What this program about*
+
 This program reads a raw text file that simulates 
 and extracts four types of data using regex patterns:
 - Email addresses (including ALU-specific validation)
